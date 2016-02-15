@@ -1,6 +1,6 @@
 ## Creating custom Mconsole sections
 
-You can [see tutorial](Extending-tutorial) to get started or read this document.
+You can see [Extending tutorial](Extending-tutorial) or read this document to get started.
 
 All custom controllers should be `resource` and extend `Milax\Mconsole\Http\Controllers\CMSController`.
 
