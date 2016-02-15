@@ -1,8 +1,6 @@
-Welcome to Milax Mconsole wiki.
+# Welcome to Milax Mconsole wiki
 
-Contents:
-
-* Installation and updating
+* [Installation and updating](installation)
 * Creating menu
 * Creating roles
 * Creating custom resources (controllers, models, views)
