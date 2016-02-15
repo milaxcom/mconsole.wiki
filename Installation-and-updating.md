@@ -25,7 +25,7 @@ Add Service Providers to config/app.php:
 ],
 ```
 
-`Important!`
+***
 
 Extend your User model (`app/User.php`) with MconsoleUser:
 
