@@ -1,49 +1,36 @@
-## Installation
+## Prepare for install
 
 Download, install and configure latest [Laravel 5](http://laravel.com) application and it's dependencies.
 
-Navigate to application directory and download latest stable mconsole.
+Navigate to application directory and download milax/mconsole package.
 
 ```sh
 $ composer require milax/mconsole
-```
-
-Update your composer.json to autoload package:
-
-```javascript
-"autoload": {
-    "psr-4": {
-        "Milax\\Mconsole\\": "vendor/milax/mconsole/src/Milax/Mconsole"
-    }
-},
 ```
 
 Add Service Providers to config/app.php:
 
 ```php
 'providers' => [
+    // ..
     Milax\Mconsole\Providers\MconsoleServiceProvider::class,
     Collective\Html\HtmlServiceProvider::class,
 ],
 'aliases' => [
-	'Form' => Collective\Html\FormFacade::class,
-	'Html' => Collective\Html\HtmlFacade::class,
+    // ..
+    'Form' => Collective\Html\FormFacade::class,
+    'Html' => Collective\Html\HtmlFacade::class,
 ],
-```
-
-Publish package files, run migrations and configure application (--force to overwrite default User model):
-
-```sh
-$ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServiceProvider" --force
-$ php artisan migrate
 ```
 
 ## Setup
 
-Extend your User model with MconsoleUser:
+`Important!`
+
+Extend your User model (`app/User.php`) with MconsoleUser:
 
 ```php
-use Milax\Mconsole;
+use Milax\Mconsole\Models\MconsoleUser;
 
 class User extends MconsoleUser
 {
@@ -51,18 +38,18 @@ class User extends MconsoleUser
 }
 ```
 
-## Usage
+## Installation
+Run mconsole installation command:
 
-Create your first user, open `http://domain.com/mconsole` in your browser and log in.
+```sh
+$ php artisan mconsole:install
+```
 
 ## Updating
 
-To update package, models, assets and migrations:
+To update package run composer dependencies update and then mconsole installation command with `--update` option:
 
 ```sh
 $ composer update
-$ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServiceProvider" --tag=migrations --force
-$ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServiceProvider" --tag=models --force
-$ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServiceProvider" --tag=assets --force
-$ php artisan migrate
+$ php artisan mconsole:install --update
 ```
