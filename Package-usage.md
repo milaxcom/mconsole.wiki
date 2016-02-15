@@ -1,18 +1,43 @@
-## Controllers
+## Creating custom Mconsole sections
 
-All custom controllers should extend `Milax\Mconsole\CMSController`.
+All custom controllers should be `resource` and extend `Milax\Mconsole\Http\Controllers\CMSController`.
 
-## Views
+Default `view()` helper function is replaced by `$this->view()` in `Milax\Mconsole\Http\Controllers\CMSController `, that will allow to overwrite package views by custom application views.
 
-Default `view()` helper function is replaced by `$this->view()` in `Milax\Mconsole\CMSController`, that will allow to overwrite package views by custom application views.
+Views should be placed in `/resources/views/mconsole`.
 
-## Middleware
-
-To use Mconsole middleware add it to your `app/Http/Kernel.php`:
+To create section models you need to extend your model by Mconsole base model, for example Page model:
 
 ```php
+# app/Page.php
+
+namespace App\Page;
+
+use Milax\Mconsole\Models\Page as BasePage;
+
+class Page extends BasePage
+{
+    // ...
+}
+```
+
+## Routing and middleware
+
+To use Mconsole middleware add it to your `app/Http/Kernel.php` in `$routeMiddleware` array:
+
+```php
+# app/Http/Kernel.php
+
 protected $routeMiddleware = [
     // ...
-    'mconsole' => \Milax\Mconsole\Middleware\MconsoleMiddleware::class,
+    'mconsole' => \Milax\Mconsole\Http\Middleware\MconsoleMiddleware::class,
 ];
+```
+
+```php
+# app/Http/routes.php
+
+Route::group(['middleware' => ['web', 'mconsole']], function () {
+    // ...
+});
 ```
