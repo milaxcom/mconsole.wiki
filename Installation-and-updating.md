@@ -14,7 +14,7 @@ Update your composer.json to autoload package:
 ```javascript
 "autoload": {
     "psr-4": {
-		"Milax\\Mconsole\\": "vendor/milax/mconsole/src/Milax/Mconsole"
+        "Milax\\Mconsole\\": "vendor/milax/mconsole/src/Milax/Mconsole"
     }
 },
 ```
@@ -37,6 +37,19 @@ Publish package files, run migrations and configure application (--force to over
 ```sh
 $ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServiceProvider" --force
 $ php artisan migrate
+```
+
+## Setup
+
+Extend you User model with MconsoleUser:
+
+```php
+use Milax\Mconsole;
+
+class User extends MconsoleUser
+{
+    //
+}
 ```
 
 ## Usage
