@@ -4,6 +4,7 @@
 
 * [Installation guide](#download-package)
 * [Extending guide](Extending-guide)
+* Blade directives
 * [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
 
 # Installation guide
@@ -37,7 +38,7 @@ Add Service Providers to config/app.php:
 
 ***
 
-Extend your User model (`app/User.php`) with MconsoleUser:
+Extend your User model (`app/User.php`) with [`Milax\Mconsole\Models\MconsoleUser`](https://github.com/misterpaladin/mconsole/blob/master/src/Milax/Mconsole/Models/MconsoleUser.php):
 
 ```php
 use Milax\Mconsole\Models\MconsoleUser;
