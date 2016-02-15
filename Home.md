@@ -3,6 +3,7 @@
 ## Table of contents
 
 * [Installation guide](#download-package)
+* [Changelog](CHANGELOG.md)
 
 ## Download package
 
