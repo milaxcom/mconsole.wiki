@@ -39,6 +39,10 @@ $ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServic
 $ php artisan migrate
 ```
 
+## Usage
+
+Create your first user, open `http://domain.com/mconsole` in your browser and log in.
+
 ## Updating
 
 To update package, models, assets and migrations:
