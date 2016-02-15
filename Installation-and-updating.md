@@ -1,3 +1,5 @@
+## Installation
+
 Download, install and configure latest [Laravel 5](http://laravel.com) application.
 
 Navigate to application directory and download latest stable mconsole and additional packages.
@@ -34,5 +36,17 @@ Publish package files, run migrations and configure application (--force to over
 
 ```sh
 $ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServiceProvider" --force
+$ php artisan migrate
+```
+
+## Updating
+
+To update package, models, assets and migrations:
+
+```sh
+$ composer update
+$ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServiceProvider" --tag=migrations --force
+$ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServiceProvider" --tag=models --force
+$ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServiceProvider" --tag=assets --force
 $ php artisan migrate
 ```
