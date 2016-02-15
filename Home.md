@@ -3,7 +3,7 @@
 ## Table of contents
 
 * [Installation guide](#download-package)
-* [Changelog](/CHANGELOG.md)
+* [Changelog](/misterpaladin/mconsole/CHANGELOG.md)
 
 ## Download package
 
