@@ -1,4 +1,4 @@
-## Prepare for install
+## Download package
 
 Download, install and configure latest [Laravel 5](http://laravel.com) application and it's dependencies.
 
@@ -7,6 +7,8 @@ Navigate to application directory and download milax/mconsole package.
 ```sh
 $ composer require milax/mconsole
 ```
+
+## Prepare for install
 
 Add Service Providers to config/app.php:
 
@@ -23,8 +25,6 @@ Add Service Providers to config/app.php:
 ],
 ```
 
-## Setup
-
 `Important!`
 
 Extend your User model (`app/User.php`) with MconsoleUser:
@@ -39,6 +39,7 @@ class User extends MconsoleUser
 ```
 
 ## Installation
+
 Run mconsole installation command:
 
 ```sh
