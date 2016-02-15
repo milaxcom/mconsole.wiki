@@ -13,7 +13,7 @@
 
 Download, install and configure latest [Laravel 5](http://laravel.com) application and it's dependencies.
 
-Navigate to application directory and download milax/mconsole package.
+Navigate to application directory and download [milax/mconsole](https://packagist.org/packages/milax/mconsole) package.
 
 ```sh
 $ composer require milax/mconsole
