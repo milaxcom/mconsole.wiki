@@ -1,12 +1,11 @@
 ## Installation
 
-Download, install and configure latest [Laravel 5](http://laravel.com) application.
+Download, install and configure latest [Laravel 5](http://laravel.com) application and it's dependencies.
 
-Navigate to application directory and download latest stable mconsole and additional packages.
+Navigate to application directory and download latest stable mconsole.
 
 ```sh
 $ composer require milax/mconsole
-$ composer require laravelcollective/html
 ```
 
 Update your composer.json to autoload package:
@@ -41,7 +40,7 @@ $ php artisan migrate
 
 ## Setup
 
-Extend you User model with MconsoleUser:
+Extend your User model with MconsoleUser:
 
 ```php
 use Milax\Mconsole;
