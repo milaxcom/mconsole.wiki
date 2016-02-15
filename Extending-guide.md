@@ -2,9 +2,9 @@
 
 You can see [Extending tutorial](Extending-tutorial) or read this document to get started.
 
-All custom controllers should be `resource` and extend `Milax\Mconsole\Http\Controllers\CMSController`.
+All custom controllers should be `resource` and extend [`Milax\Mconsole\Http\Controllers\CMSController`](https://github.com/misterpaladin/mconsole/blob/master/src/Milax/Mconsole/Http/Controllers/CMSController.php).
 
-Default `view()` helper function is replaced by `$this->view()` in `Milax\Mconsole\Http\Controllers\CMSController `, that will allow to overwrite package views by custom application views.
+Default `view()` helper function is replaced by `$this->view()` in [`Milax\Mconsole\Http\Controllers\CMSController`](https://github.com/misterpaladin/mconsole/blob/master/src/Milax/Mconsole/Http/Controllers/CMSController.php), that will allow to overwrite package views by custom application views.
 
 Views should be placed in `/resources/views/mconsole`. To use views from package, use `mconsole::viewname`.
 
@@ -48,7 +48,7 @@ Route::group(['middleware' => ['web', 'mconsole']], function () {
 
 Mconsole has predefined Blade extensions that will update with future Mconsole versions.
 
-If you want to overwrite these extensions, extend `Milax/Mconsole/Blade/BladeMconsoleExtensions.php`
+If you want to overwrite these extensions, extend [`Milax\Mconsole\Blade\BladeMconsoleExtensions`](https://github.com/misterpaladin/mconsole/blob/master/src/Milax/Mconsole/Blade/BladeMconsoleExtensions.php)
 
 ```php
 use Milax\Mconsole\Blade\BladeMconsoleExtensions;
