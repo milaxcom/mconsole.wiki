@@ -1,1 +1,38 @@
-# Installation and updating
+Download, install and configure latest [Laravel 5](http://laravel.com) application.
+
+Navigate to application directory and download latest stable mconsole and additional packages.
+
+```sh
+$ composer require milax/mconsole
+$ composer require laravelcollective/html
+```
+
+Update your composer.json to autoload package:
+
+```javascript
+"autoload": {
+    "psr-4": {
+		"Milax\\Mconsole\\": "vendor/milax/mconsole/src/Milax/Mconsole"
+    }
+},
+```
+
+Add Service Providers to config/app.php:
+
+```php
+'providers' => [
+    Milax\Mconsole\Providers\MconsoleServiceProvider::class,
+    Collective\Html\HtmlServiceProvider::class,
+],
+'aliases' => [
+	'Form' => Collective\Html\FormFacade::class,
+	'Html' => Collective\Html\HtmlFacade::class,
+],
+```
+
+Publish package files, run migrations and configure application (--force to overwrite default User model):
+
+```sh
+$ php artisan vendor:publish --provider="Milax\Mconsole\Providers\MconsoleServiceProvider" --force
+$ php artisan migrate
+```
