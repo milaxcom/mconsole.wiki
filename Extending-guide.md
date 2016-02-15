@@ -43,3 +43,18 @@ Route::group(['middleware' => ['web', 'mconsole']], function () {
     // ...
 });
 ```
+
+## Blade extensions
+
+Mconsole has predefined Blade extensions that will update with future Mconsole versions.
+
+If you want to overwrite these extensions, extend `Milax/Mconsole/Blade/BladeMconsoleExtensions.php`
+
+```php
+use Milax\Mconsole\Blade\BladeMconsoleExtensions;
+
+class MyBladeExtensions extends BladeMconsoleExtensions
+{
+    // ...
+}
+```
