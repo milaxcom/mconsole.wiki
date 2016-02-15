@@ -1,9 +1,62 @@
 # Welcome to Milax Mconsole wiki
 
-* [Installation and updating](Installation-and-updating)
-* [Creating menu](Creating-menu)
-* [Creating roles](Creating-roles)
-* [Creating users](Creating-users)
-* Creating custom resources (controllers, models, views)
-* [Important notes](Important-notes)
-* [Traits](Traits)
+## Table of contents
+
+* [Installation guide](#download-package)
+
+## Download package
+
+Download, install and configure latest [Laravel 5](http://laravel.com) application and it's dependencies.
+
+Navigate to application directory and download milax/mconsole package.
+
+```sh
+$ composer require milax/mconsole
+```
+
+## Prepare for install
+
+Add Service Providers to config/app.php:
+
+```php
+'providers' => [
+    // ..
+    Milax\Mconsole\Providers\MconsoleServiceProvider::class,
+    Collective\Html\HtmlServiceProvider::class,
+],
+'aliases' => [
+    // ..
+    'Form' => Collective\Html\FormFacade::class,
+    'Html' => Collective\Html\HtmlFacade::class,
+],
+```
+
+***
+
+Extend your User model (`app/User.php`) with MconsoleUser:
+
+```php
+use Milax\Mconsole\Models\MconsoleUser;
+
+class User extends MconsoleUser
+{
+    //
+}
+```
+
+## Installation
+
+Run mconsole installation command:
+
+```sh
+$ php artisan mconsole:install
+```
+
+## Updating
+
+To update package run composer dependencies update and then mconsole installation command with `--update` option:
+
+```sh
+$ composer update
+$ php artisan mconsole:install --update
+```
