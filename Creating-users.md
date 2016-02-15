@@ -6,7 +6,7 @@ Before creating new user you need to:
 To create a new user:
 
 ```php
-$user = new User();
+$user = new App\User();
 
 $user->role_id = 1;
 $user->name = 'Admin';
