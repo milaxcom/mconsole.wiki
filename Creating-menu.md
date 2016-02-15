@@ -3,8 +3,6 @@ Menu is stored in database and has a tree type with two levels depth.
 To create few menu items:
 
 ```php
-<?php
-
 use Milax\Mconsole;
 
 MconsoleMenu::create([
