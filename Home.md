@@ -6,3 +6,4 @@
 * [Creating users](Creating-users)
 * Creating custom resources (controllers, models, views)
 * [Important notes](Important-notes)
+* [Traits](Traits)
