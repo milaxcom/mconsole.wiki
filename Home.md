@@ -2,6 +2,6 @@
 
 * [Installation and updating](Installation-and-updating)
 * [Creating menu](Creating-menu)
-* Creating roles
+* [Creating roles](Creating-roles)
 * Creating users
 * Creating custom resources (controllers, models, views)
