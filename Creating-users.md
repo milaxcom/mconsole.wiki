@@ -6,10 +6,12 @@ Before creating new user you need to:
 To create a new user:
 
 ```php
-User::create([
-    'role_id' => 1,
-    'name' => 'Admin',
-    'email' => 'admin@domain.com',
-    'password' => bcrypt('123456'),
-]);
+$user = new User();
+
+$user->role_id = 1;
+$user->name = 'Admin';
+$user->email = 'admin@domain.com';
+$user->password = bcrypt('123456');
+
+$user->save();
 ```
