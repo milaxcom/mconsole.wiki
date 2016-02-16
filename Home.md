@@ -5,7 +5,7 @@
 * [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
 
 #### Usage
-* [Extending guide](Extending-guide)
+* [Extending Mconsole](Extending-guide)
 
 #### Customizing
 * [Creating menus](Creating-menus)
