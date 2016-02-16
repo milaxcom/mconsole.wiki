@@ -63,9 +63,11 @@ $ php artisan mconsole:install
 
 ## Updating
 
-To update package run composer dependencies update and then mconsole installation command with `--update` option:
+To update package run `composer update` and then `php artisan mconsole:install --update` option:
 
 ```sh
-$ composer update
+$ composer update --no-scripts
 $ php artisan mconsole:install --update
 ```
+
+The `--update` option will not prompt for any user input so it is safe for CI.
