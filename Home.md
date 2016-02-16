@@ -8,10 +8,10 @@
 
 #### Usage
 * [Extending guide](Extending-guide)
-* [Blade directives](Blade-directives)
 
 #### Customizing
 * [Creating menus](Creating-menus)
+* [Blade directives](Blade-directives)
 
 # Installation guide
 
