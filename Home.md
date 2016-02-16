@@ -19,7 +19,7 @@ Navigate to application directory and download [milax/mconsole](https://packagis
 $ composer require milax/mconsole
 ```
 
-## Prepare for install
+## Prepare for installation
 
 Add Service Providers to config/app.php:
 
@@ -48,6 +48,10 @@ class User extends MconsoleUser
     //
 }
 ```
+
+***
+
+Add `/public/massets` to your `.gitignore` file.
 
 ## Installation
 
