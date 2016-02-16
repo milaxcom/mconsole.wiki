@@ -1,7 +1,5 @@
 # Welcome to Milax Mconsole wiki
 
-## Table of contents
-
 #### General
 * [Installation guide](#download-package)
 * [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
