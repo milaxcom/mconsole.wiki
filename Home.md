@@ -6,7 +6,7 @@
 
 #### Usage
 * [Extending Mconsole](Extending-Mconsole)
+* [Blade directives](Blade-directives)
 
 #### Customizing
 * [Creating menus](Creating-menus)
-* [Blade directives](Blade-directives)
