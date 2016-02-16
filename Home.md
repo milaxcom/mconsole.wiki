@@ -4,7 +4,7 @@
 
 * [Installation guide](#download-package)
 * [Extending guide](Extending-guide)
-* Blade directives
+* [Blade directives](Blade-directives)
 * [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
 
 # Installation guide
