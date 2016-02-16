@@ -2,10 +2,16 @@
 
 ## Table of contents
 
+#### General
 * [Installation guide](#download-package)
+* [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
+
+#### Usage
 * [Extending guide](Extending-guide)
 * [Blade directives](Blade-directives)
-* [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
+
+#### Customizing
+* [Creating menus](Creating-menus)
 
 # Installation guide
 
