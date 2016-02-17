@@ -27,7 +27,7 @@ Add Service Providers to config/app.php:
 
 ***
 
-Extend your User model (`app/User.php`) with [`Milax\Mconsole\Models\MconsoleUser`](https://github.com/misterpaladin/mconsole/blob/master/src/Milax/Mconsole/Models/MconsoleUser.php):
+Update your User model (`app/User.php`) with [`Milax\Mconsole\Models\MconsoleUser`](https://github.com/misterpaladin/mconsole/blob/master/src/Milax/Mconsole/Models/MconsoleUser.php):
 
 ```php
 use Milax\Mconsole\Models\MconsoleUser;
@@ -37,6 +37,8 @@ class User extends MconsoleUser
     //
 }
 ```
+
+Also delete `protected $fillable` property from User model.
 
 ***
 
