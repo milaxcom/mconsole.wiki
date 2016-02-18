@@ -10,3 +10,6 @@
 
 #### Customizing
 * [Creating menus](Creating-menus)
+
+#### Code
+* [Traits](Traits)
