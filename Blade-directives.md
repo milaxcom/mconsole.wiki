@@ -1,3 +1,3 @@
 ## Date
 * `@datetime('d.m.Y H:i:s')` - show date with given date format
-* `@file($id)` - show file view with given file id
+* `@upload($id)` - show files upload form (each form should have unique `$id`, if multiple forms used in page)
