@@ -1,9 +1,6 @@
-# Controller Traits
+All traits namespace is `Milax\Mconsole\Traits`.
 
-Use traits with backslash:
-```php
-use \Redirectable, \Uploadable;
-```
+# Controller Traits
 
 ## Redirectable
 
