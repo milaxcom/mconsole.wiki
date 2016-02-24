@@ -1,5 +1,3 @@
-All traits namespace is `Milax\Mconsole\Traits`.
-
 # Controller Traits
 
 ## Redirectable
@@ -9,7 +7,7 @@ Automatically redirects you after CRUD operations in resource controllers, shows
 Controller must have `protected $redirectTo` property with url to redirect on.
 
 ```php
-use Redirectable;
+use \Milax\Mconsole\Traits\Redirectable;
 
 protected $redirectTo = '/mconsole/users';
 
@@ -20,7 +18,7 @@ protected $redirectTo = '/mconsole/users';
 Automatically creates pagination for given model with defined table headers.
 
 ```php
-use Paginatable;
+use \Milax\Mconsole\Traits\Paginatable;
 
 protected $model = 'App\User';
 protected $pageLength = 20;
