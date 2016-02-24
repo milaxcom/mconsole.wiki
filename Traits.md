@@ -9,7 +9,7 @@ Automatically redirects you after CRUD operations in resource controllers, shows
 Controller must have `protected $redirectTo` property with url to redirect on.
 
 ```php
-use \Redirectable;
+use Redirectable;
 
 protected $redirectTo = '/mconsole/users';
 
@@ -20,7 +20,7 @@ protected $redirectTo = '/mconsole/users';
 Automatically creates pagination for given model with defined table headers.
 
 ```php
-use \Paginatable;
+use Paginatable;
 
 protected $model = 'App\User';
 protected $pageLength = 20;
