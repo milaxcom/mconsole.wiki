@@ -11,8 +11,8 @@ use \Milax\Mconsole\Traits\Redirectable;
 
 public function __construct()
 {
-    $this->redirects('/mconsole/users');
-    $this->redirects(['/mconsole/permissions', '/mconsole/users', '/mconsole/users']);
+    $this->setRedirects('/mconsole/users');
+    $this->setRedirects(['/mconsole/permissions', '/mconsole/users', '/mconsole/users']);
 }
 
 ```
@@ -35,7 +35,7 @@ Automatically creates pagination for given model with defined table headers.
 use \Milax\Mconsole\Traits\Paginatable;
 
 protected $model = 'App\User';
-protected $pageLength = 20;
+protected $perPage = 20;
 
 public function index()
 {
@@ -47,7 +47,18 @@ public function index()
         ];
     });
 }
+```
 
+Alternatively you can set per page number by using `$this->setPerPage(20)`.
+
+```php
+return $this->setPerPage(20)->paginate('mconsole::users.list', function ($item) {
+	return [
+		'#' => $item->id,
+		'Name' => $item->name,
+		'Email' => $item->email,
+	];
+});
 ```
 
 ## Filterable
