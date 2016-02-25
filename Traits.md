@@ -4,16 +4,20 @@
 
 Automatically redirects you after CRUD operations in resource controllers, shows flash message with CRUD status.
 
-Controller must have `protected $redirectTo` property with url to redirect on.
+You can pass string or array with `CREATE, UPDATE, DELETE` sequence:
 
 ```php
 use \Milax\Mconsole\Traits\Redirectable;
 
-protected $redirectTo = '/mconsole/users';
+public function __construct()
+{
+    $this->redirects('/mconsole/users');
+    $this->redirects(['/mconsole/permissions', '/mconsole/users', '/mconsole/users']);
+}
 
 ```
 
-You can set `protected $redirectTo` as array with `create, update, delete` urls:
+Alternatively you can set `protected $redirectTo` as string or array with `create, update, delete` urls:
 
 ```php
 protected $redirectTo = [
