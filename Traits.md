@@ -13,6 +13,16 @@ protected $redirectTo = '/mconsole/users';
 
 ```
 
+You can set `protected $redirectTo` as array with `create, update, delete` urls:
+
+```php
+protected $redirectTo = [
+    '/mconsole/permissions',
+    '/mconsole/users',
+    '/mconsole/users',
+];
+```
+
 ## Paginatable
 
 Automatically creates pagination for given model with defined table headers.
@@ -36,5 +46,20 @@ public function index()
 
 ```
 
+## Filterable
 
-...
+Automatically creates filter form for queries. You can set rules by using these methods in your controller:
+
+```php
+use Milax\Mconsole\Traits\Filterable;
+
+protected $model = 'App\User';
+
+public function __construct()
+{
+    $this->setText('Email', 'email', true)
+        ->setSelect('Role', 'role_id', MconsoleRole::all()->lists('name', 'id'), true);
+}
+```
+
+This will create text field with label `Email` that will search for `email` column in model `App\User` with exact match, and same select input `Role` with key `role_id` and options from MconsoleRole model.
