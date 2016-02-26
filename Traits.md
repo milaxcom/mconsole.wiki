@@ -36,29 +36,12 @@ use \Milax\Mconsole\Traits\Paginatable;
 
 protected $model = 'App\User';
 protected $perPage = 20;
-
-public function index()
-{
-    return $this->paginate('mconsole::users.list', function ($item) {
-        return [
-            '#' => $item->id,
-            'Name' => $item->name,
-            'Email' => $item->email,
-        ];
-    });
-}
 ```
 
 Alternatively you can set per page number by using `$this->setPerPage(20)`.
 
 ```php
-return $this->setPerPage(20)->paginate('mconsole::users.list', function ($item) {
-	return [
-		'#' => $item->id,
-		'Name' => $item->name,
-		'Email' => $item->email,
-	];
-});
+$this->setPerPage(20);
 ```
 
 ## Filterable
@@ -98,4 +81,12 @@ protected $filters = [
         ]
     ],
 ];
+```
+
+## HasQueryTraits
+
+If you using one `Paginatable`, `Filterable` or both traits you are required to use this trait.
+
+```
+
 ```
