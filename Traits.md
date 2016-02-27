@@ -60,8 +60,6 @@ public function __construct()
 }
 ```
 
-This will create text field with label `Email` that will search for `email` column in model `App\User` with exact match, and same select input `Role` with key `role_id` and options from MconsoleRole model.
-
 Alternatively you can set filters by assigning `protected $filters` property array:
 
 ```php
