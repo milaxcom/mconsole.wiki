@@ -10,18 +10,12 @@ $ composer require milax/mconsole
 
 ## Prepare for installation
 
-Add Service Providers to config/app.php:
+Add Service Provider to config/app.php:
 
 ```php
 'providers' => [
     // ..
     Milax\Mconsole\Providers\MconsoleServiceProvider::class,
-    Collective\Html\HtmlServiceProvider::class,
-],
-'aliases' => [
-    // ..
-    'Form' => Collective\Html\FormFacade::class,
-    'Html' => Collective\Html\HtmlFacade::class,
 ],
 ```
 
