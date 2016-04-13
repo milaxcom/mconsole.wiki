@@ -1,11 +1,11 @@
 # Welcome to Milax Mconsole wiki
 
-#### General
+#### Getting started
 * [Installation guide](Installation-guide)
+* [Tutorial to modules](#)
 * [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
 
-#### Usage
-* [Extending Mconsole](Extending-Mconsole)
+#### Modules
 * [Blade directives](Blade-directives)
 
 #### Customizing
