@@ -2,7 +2,7 @@
 
 #### Getting started
 * [Installation guide](Installation-guide)
-* [Tutorial to modules](#)
+* [Introduction to modules]()
 * [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
 
 #### Modules
