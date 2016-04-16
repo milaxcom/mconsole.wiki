@@ -5,11 +5,8 @@
 * [Introduction to modules](Introduction-to-modules)
 * [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
 
-#### Modules
+#### Content
 * [Blade directives](Blade-directives)
-
-#### Customizing
-* [Creating menus](Creating-menus)
 
 #### Code
 * [Traits](Traits)
