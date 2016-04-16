@@ -6,6 +6,7 @@ Navigate to application directory and download [milax/mconsole](https://packagis
 
 ```sh
 $ composer require milax/mconsole
+$ comopser require doctrine/dbal
 ```
 
 ## Prepare for installation
@@ -32,7 +33,7 @@ class User extends MconsoleUser
 }
 ```
 
-Also delete `protected $fillable` property from User model.
+Also delete all methods and properties.
 
 ***
 
@@ -55,4 +56,4 @@ $ composer update --no-scripts
 $ php artisan mconsole:install --update
 ```
 
-The `--update` option will not prompt for any user input so it is safe for CI.
+The `--update` option will not prompt for any user input.
