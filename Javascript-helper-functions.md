@@ -1,4 +1,4 @@
-#### trans()
+#### trans(key)
 
 * `@param` `key` `String`
 
@@ -22,7 +22,7 @@ var value = trans('foo');
 
 ***
 
-#### notification()
+#### notification(type, text, title)
 
 * `@param` `type` `String`
 * `@param` `text` `String`
