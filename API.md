@@ -2,7 +2,7 @@
 
 ## Images
 
-#### attach($data)
+##### attach($data)
 
 Attach images collection to given object
 
@@ -15,7 +15,7 @@ Attach images collection to given object
 
 ***
 
-#### get($group, $class, $id, $url, $scriptURL)
+##### get($group, $class, $id, $url, $scriptURL)
 
 Get images for given group, class and id
 
@@ -27,7 +27,7 @@ Get images for given group, class and id
 
 ***
 
-#### preview($dir, $fileID = null)
+##### preview($dir, $fileID = null)
 
 Get image preview
 
@@ -37,7 +37,7 @@ Get image preview
 
 ***
 
-#### upload($config = [])
+##### upload($config = [])
 
 Handle images upload to tmp directory
 
@@ -46,7 +46,7 @@ Handle images upload to tmp directory
 
 ***
 
-#### delete($id)
+##### delete($id)
 
 Delete image by given id
 
@@ -55,7 +55,7 @@ Delete image by given id
 
 ***
 
-#### handle($closure)
+##### handle($closure)
 
 Register callback handler
 
@@ -65,7 +65,7 @@ Register callback handler
 
 ## Info
 
-#### setAppVersion($version)
+##### setAppVersion($version)
 
 Set App version
 
@@ -74,7 +74,7 @@ Set App version
 
 ***
 
-#### getAppVersion()
+##### getAppVersion()
 
 Get App version
 
@@ -84,7 +84,7 @@ Get App version
 
 ## Menu
 
-#### get($flatten = false)
+##### get($flatten = false)
 
 Get application menu tree
 
@@ -95,7 +95,7 @@ Get application menu tree
 
 ## Modules
 
-#### get($key = null)
+##### get($key = null)
 
 Get list of modules
 
