@@ -1,6 +1,10 @@
 # API
 
+All API classes located in `Milax\Mconsole\Core\API` namespace and accessible by `app('API') object`.
+
 ## Images
+
+`app('API')->images`
 
 ##### attach($data)
 
@@ -63,6 +67,8 @@ Register callback handler
 
 ## Info
 
+`app('API')->info`
+
 ##### setAppVersion($version)
 
 Set App version
@@ -80,6 +86,8 @@ Get App version
 
 ## Menu
 
+`app('API')->menu`
+
 ##### get($flatten = false)
 
 Get application menu tree
@@ -88,6 +96,8 @@ Get application menu tree
 * `@return` `\Illuminate\Support\Collection`
 
 ## Modules
+
+`app('API')->modules`
 
 ##### get($key = null)
 
@@ -133,6 +143,8 @@ Uninstall module package
 
 ## Notifications
 
+`app('API')->notifications`
+
 ##### push($title, $text, $link = null, $user = null)
 
 Push notification
@@ -162,6 +174,8 @@ Get unread notifications
 
 ## Options
 
+`app('API')->options`
+
 ##### get($key)
 
 Get option value by its key
@@ -189,6 +203,8 @@ Remove options from database
 
 ## Quick Menu
 
+`app('API')->quickmenu`
+
 ##### register($callback)
 
 Register callback function
@@ -205,6 +221,8 @@ Get all quick menu items
 * `@return` `\Illumiate\Support\Collection`
 
 ## Quotes
+
+`app('API')->quotes`
 
 ##### get()
 
@@ -242,6 +260,8 @@ Get random quote author
 
 ## Search
 
+`app('API')->search`
+
 ##### register($callback)
 
 Register search engine callback
@@ -259,6 +279,8 @@ Handle search
 * `@return` `\Illuminate\Support\Collection`
 
 ## Translations
+
+`app('API')->translations`
 
 ##### load()
 
