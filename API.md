@@ -4,7 +4,7 @@ All API classes located in `Milax\Mconsole\Core\API` namespace and accessible by
 
 ## Images
 
-`app('API')->images->attach($data)`
+##### app('API')->images->attach($data)
 
 Attach images collection to given object
 
@@ -17,7 +17,7 @@ Attach images collection to given object
 
 ***
 
-`app('API')->images->get($group, $class, $id, $url, $scriptURL)`
+##### app('API')->images->get($group, $class, $id, $url, $scriptURL)
 
 Get images for given group, class and id
 
