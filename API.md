@@ -23,7 +23,7 @@ Get images for given group, class and id
 * `@param`  `string` `$class` [Related class name]
 * `@param`  `int`    `$id`    [Related object id]
 * `@param`  `string` `$url`   [Prefix URL]
-* `@return` `Illuminate\Support\Collection`
+* `@return` `\Illuminate\Support\Collection`
 
 ***
 
@@ -61,8 +61,6 @@ Register callback handler
 
 `@return` `void`
 
-***
-
 ## Info
 
 ##### setAppVersion($version)
@@ -80,8 +78,6 @@ Get App version
 
 * `@return` `mixed`
 
-***
-
 ## Menu
 
 ##### get($flatten = false)
@@ -89,9 +85,7 @@ Get App version
 Get application menu tree
 
 * `@param` `bool` `$flatten` [True to flat array]
-* `@return` `Illuminate\Support\Collection`
-
-***
+* `@return` `\Illuminate\Support\Collection`
 
 ## Modules
 
@@ -103,3 +97,177 @@ Get list of modules
 * `@return` `array`
 
 ***
+
+##### scan()
+
+Scan for new modules
+
+* `@return` `\Milax\Mconsole\Core\API\Modules`
+
+***
+
+##### extend($module)
+
+Extend module
+
+* `@param` `MconsoleModule` `$module` [Module object]
+* `@return` `int`
+
+***
+
+##### install($module)
+
+Install module package migrations, assets
+
+* `@param` `MconsoleModule` `$module` [Module object]
+* `@return` `\Milax\Mconsole\Core\API\Modules`
+
+***
+
+##### uninstall($module)
+
+Uninstall module package
+
+* `@param` `MconsoleModule` `$module` [ModuleObject]
+* `@return` `\Milax\Mconsole\Core\API\Modules`
+
+## Notifications
+
+##### push($title, $text, $link = null, $user = null)
+
+Push notification
+
+* `@param`  `string` `$title` [Notification title]
+* `@param`  `string` `$text`  [Notification text]
+* `@param`  `string` `$link`  [Link on click]
+* `@param`  `int` `$user`  [User id]
+* `@return` `mixed`
+
+***
+
+##### seen($id)
+
+Mark notification as seen
+
+* `@param` `int` `$id` [Message id]
+* `@return` `mixed`
+
+***
+
+##### get()
+
+Get unread notifications
+
+* `@return` `\Illuminate\Support\Collection`
+
+## Options
+
+##### get($key)
+
+Get option value by its key
+
+* `@param`  `string` `$key`
+* `@return` `mixed`
+
+***
+
+##### install($options)
+
+Create or update options
+
+* `@param` `array` `$options` [Options array]
+* `@return` `void`
+
+***
+
+##### uninstall($options)
+
+Remove options from database
+
+* `@param` `array` `$options` [Options array]
+* `@return` `void`
+
+## Quick Menu
+
+##### register($callback)
+
+Register callback function
+
+* `@param` `Closure` `$callback`
+* `@return` `void`
+
+***
+
+##### get()
+
+Get all quick menu items
+
+* `@return` `\Illumiate\Support\Collection`
+
+## Quotes
+
+##### get()
+
+Get all quotes
+
+* `@return` `\Illuminate\Support\Collection`
+
+***
+
+##### getRandom()
+
+Get random quote
+
+* `@return` `array`
+
+***
+
+##### shuffle()
+
+Shuffle quotes, set random quote in $this->random
+
+* `@return` `void`
+
+##### getText()
+
+Get random quote text
+
+* `@return` `string`
+
+##### getAuthor()
+
+Get random quote author
+
+* `@return` `string`
+
+## Search
+
+##### register($callback)
+
+Register search engine callback
+
+* `@param` `Closure` `$callback`
+* `@return` `void`
+
+***
+
+##### handle($text)
+
+Handle search
+
+* `@param` `string` `$text`
+* `@return` `\Illuminate\Support\Collection`
+
+## Translations
+
+##### load()
+
+Load and merge translations
+
+* `@return` `void`
+
+##### setUserLocale()
+
+Set Application locale for current user settings
+
+* `@return` `void`
