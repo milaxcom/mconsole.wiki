@@ -7,6 +7,7 @@
 
 #### Content
 * [Blade directives](Blade-directives)
+* [Javascript helper functions](Javascript-helper-functions)
 
 #### Code
 * [Traits](Traits)
