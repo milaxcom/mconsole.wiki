@@ -11,6 +11,7 @@ $ comopser require doctrine/dbal
 
 ## Prepare for installation
 
+### Service Providers
 Add Service Provider to config/app.php:
 
 ```php
@@ -21,6 +22,8 @@ Add Service Provider to config/app.php:
 ```
 
 ***
+
+### Models
 
 Update your User model (`app/User.php`) with [`Milax\Mconsole\Models\MconsoleUser`](https://github.com/misterpaladin/mconsole/blob/master/src/Milax/Mconsole/Models/MconsoleUser.php):
 
@@ -37,7 +40,22 @@ Also delete all methods and properties.
 
 ***
 
-Add `/public/massets` to your `.gitignore` file.
+### Migrations
+
+Delete all default migrations from `/database/migrations` directory.
+
+***
+
+### Gitignore
+
+Add to project `.gitignore` file:
+
+```
+/public/massets
+/public/storage
+/database/migrations/*
+!/database/migrations/.gitkeep
+```
 
 ## Installation
 
