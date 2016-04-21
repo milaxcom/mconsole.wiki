@@ -65,7 +65,7 @@ Run mconsole installation command:
 $ php artisan mconsole:install
 ```
 
-Create symlink for display images
+Create symlink for display images:
 ```sh
 $ ln -s PROJECT_PATH/storage/app/public PROJECT_PATH/public/storage
 ```
