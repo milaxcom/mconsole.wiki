@@ -1,9 +1,14 @@
-# Uploads
+### Uploads
 - `MX_UPLOADS_PATH` — Absolute path to uploads directory,
     
-# Upload types
+### Upload types
 
 Used in uploader form.
+
+- `MX_UPLOAD_TYPE_IMAGE` — 'Image'
+- `MX_UPLOAD_TYPE_AUDIO` — 'Audio'
+- `MX_UPLOAD_TYPE_VIDEO` — 'Video'
+- `MX_UPLOAD_TYPE_DOCUMENT` — 'Generic File'
 
 ```
 @include('mconsole::forms.upload', [
@@ -16,18 +21,17 @@ Used in uploader form.
 ])
 ```
 
-- `MX_UPLOAD_TYPE_IMAGE` — 'Image'
-- `MX_UPLOAD_TYPE_AUDIO` — 'Audio'
-- `MX_UPLOAD_TYPE_VIDEO` — 'Video'
-- `MX_UPLOAD_TYPE_DOCUMENT` — 'Generic File'
-    
-# Modules
+### Modules
 - `MODULESEARCH` — 'Mconsole'
 - `BOOTSTRAPFILE` — 'bootstrap.php'
 
-# Forms
+### Forms
 
 Used in in `mconsole::forms.select` view as translated options.
+
+- `MX_SELECT_STATE` — 'Enabled or Disabled'
+- `MX_SELECT_YESNO` — 'Yes or No'
+- `MX_SELECT_SHOW` — 'Show or Hide'
 
 ```
 @include('mconsole::forms.select', [
@@ -36,7 +40,3 @@ Used in in `mconsole::forms.select` view as translated options.
     'type' => MX_SELECT_STATE,
 ])
 ```
-
-- `MX_SELECT_STATE` — 'Enabled or Disabled'
-- `MX_SELECT_YESNO` — 'Yes or No'
-- `MX_SELECT_SHOW` — 'Show or Hide'
