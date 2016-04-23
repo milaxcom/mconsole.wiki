@@ -5,6 +5,9 @@
 * [Introduction to modules](Introduction-to-modules)
 * [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
 
+#### System
+* [Constants](Constants)
+
 #### API
 * [Images](API#images)
 * [Info](API#info)
