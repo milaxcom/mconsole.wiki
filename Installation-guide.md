@@ -28,7 +28,7 @@ Add Service Provider to config/app.php:
 ],
 ```
 
-NOTE: Insert after `App\Providers\EventServiceProvider::class` and before `App\Providers\RouteServiceProvider::class`.
+NOTE: Insert exactly after `App\Providers\EventServiceProvider::class` and before `App\Providers\RouteServiceProvider::class`.
 
 ***
 
