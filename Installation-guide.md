@@ -48,10 +48,14 @@ Delete all default migrations from `/database/migrations` directory.
 
 ### Gitignore
 
-Add to project `.gitignore` file:
+Update your project `.gitignore` file:
 
 ```
+/vendor
+/node_modules
+.env
 /public/massets
+/public/mconsole-modules
 /public/storage
 /database/migrations/*
 !/database/migrations/.gitkeep
