@@ -17,9 +17,18 @@ Add Service Provider to config/app.php:
 ```php
 'providers' => [
     // ..
+    /*
+     * Application Service Providers...
+     */
+    App\Providers\AppServiceProvider::class,
+    App\Providers\AuthServiceProvider::class,
+    App\Providers\EventServiceProvider::class,
     Milax\Mconsole\Providers\MconsoleServiceProvider::class,
+    App\Providers\RouteServiceProvider::class,
 ],
 ```
+
+NOTE: Insert after `App\Providers\EventServiceProvider::class` and before `App\Providers\RouteServiceProvider::class`.
 
 ***
 
