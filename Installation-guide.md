@@ -78,11 +78,6 @@ Run mconsole installation command:
 $ php artisan mconsole:install
 ```
 
-Create symlink for display images:
-```sh
-$ ln -s PROJECT_PATH/storage/app/public PROJECT_PATH/public/storage
-```
-
 ## Updating
 
 To update package run `composer update` and then `php artisan mconsole:install --update` option:
