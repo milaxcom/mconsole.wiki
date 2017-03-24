@@ -1,6 +1,6 @@
 # API
 
-All API classes located in `Milax\Mconsole\Core\API` namespace and accessible by `app('API') object`.
+All API instances located in `Milax\Mconsole\Core\API` namespace and accessible by `app('API') object`.
 
 ## Images
 
