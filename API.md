@@ -6,30 +6,33 @@ All API instances located in `Milax\Mconsole\Core\API` namespace and accessible 
 
 `app('API')->uploads`
 
-### attach($data)
+### attach([])
 
-Attach uploads collection to given object
+Attach uploaded files collection to given object
 
 `@return mixed`
 
 | type       | name    | description       |
 |------------|---------|-------------------|
 | string     | group   | Group name        |
-| Collection | images  | Images collection |
+| Collection | images  | Files collection |
 | mixed      | related | Related object    |
 | bool       | unique  | Should be unique  |
 
 ***
 
-##### get($group, $class, $id, $url, $scriptURL)
+### get(string $group, string $class, int $id, string $url, $scriptURL)
 
-Get images for given group, class and id
+Get files for given group, class and id
 
-* `@param`  `string` `$group` [Group name]
-* `@param`  `string` `$class` [Related class name]
-* `@param`  `int`    `$id`    [Related object id]
-* `@param`  `string` `$url`   [Prefix URL]
-* `@return` `\Illuminate\Support\Collection`
+`@return \Illuminate\Support\Collection`
+
+| type   | name  | description        |
+|--------|-------|--------------------|
+| string | group | Group name         |
+| string | class | Related class name |
+| int    | id    | Related object id  |
+| string | url   | Prefix URL         |
 
 ***
 
