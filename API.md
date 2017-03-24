@@ -2,20 +2,22 @@
 
 All API instances located in `Milax\Mconsole\Core\API` namespace and accessible by `app('API') object`.
 
-## Images
+## Uploads
 
-`app('API')->images`
+`app('API')->uploads`
 
-##### attach($data)
+### attach($data)
 
-Attach images collection to given object
+Attach uploads collection to given object
 
-* `@param`  `string` `$data['group']`   [Group name]
-* `@param`  `Collection` `$data['images']`  [Images collection]
-* `@param`  `mixed` `$data['related']` [Related object]
-* `@param`  `mixed` `$data['unique']` [Should be unique]
+`@return mixed`
 
-* `@return` `mixed`
+| type       | name    | description       |
+|------------|---------|-------------------|
+| string     | group   | Group name        |
+| Collection | images  | Images collection |
+| mixed      | related | Related object    |
+| bool       | unique  | Should be unique  |
 
 ***
 
