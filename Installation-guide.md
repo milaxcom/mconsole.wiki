@@ -1,6 +1,6 @@
 ## Download package
 
-Download, install and configure latest [Laravel 5](http://laravel.com) application and it's dependencies.
+Download, install and configure latest [Laravel 5.4](http://laravel.com) application and it's dependencies.
 
 Navigate to application directory and download [milax/mconsole](https://packagist.org/packages/milax/mconsole) package.
 
@@ -22,19 +22,20 @@ Add Service Provider to config/app.php:
      */
     App\Providers\AppServiceProvider::class,
     App\Providers\AuthServiceProvider::class,
+    // App\Providers\BroadcastServiceProvider::class,
     App\Providers\EventServiceProvider::class,
     Milax\Mconsole\Providers\MconsoleServiceProvider::class,
     App\Providers\RouteServiceProvider::class,
 ],
 ```
 
-NOTE: Insert exactly after `App\Providers\EventServiceProvider::class` and before `App\Providers\RouteServiceProvider::class`.
+NOTE: Insert between `App\Providers\EventServiceProvider::class,` and `App\Providers\RouteServiceProvider::class`.
 
 ***
 
 ### Models
 
-Update your User model (`app/User.php`) with [`Milax\Mconsole\Models\MconsoleUser`](https://github.com/misterpaladin/mconsole/blob/master/src/Milax/Mconsole/Models/MconsoleUser.php):
+Update your User model (`app/User.php`) with `Milax\Mconsole\Models\MconsoleUser`:
 
 ```php
 use Milax\Mconsole\Models\MconsoleUser;
@@ -62,12 +63,12 @@ Update your project `.gitignore` file:
 ```
 /vendor
 /node_modules
-.env
 /public/massets
 /public/mconsole-modules
 /public/storage
 /database/migrations/*
 !/database/migrations/.gitkeep
+.env
 ```
 
 ## Installation
