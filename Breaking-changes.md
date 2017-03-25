@@ -1,4 +1,4 @@
-# 0.5
+# Mconsole 0.5
 
 HTTP
 - Requests inherits from `Illuminate\Foundation\Http\FormRequest`, instead of `App\Http\Requests\Request`
