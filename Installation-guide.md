@@ -68,6 +68,7 @@ Update your project `.gitignore` file:
 /public/storage
 /database/migrations/*
 !/database/migrations/.gitkeep
+/storage/tmp/*
 .env
 ```
 
