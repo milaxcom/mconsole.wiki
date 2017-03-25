@@ -2,8 +2,7 @@
 
 #### Getting started
 - [Installation guide](Installation-guide)
-- [Introduction to modules](Introduction-to-modules)
-- [Changelog](/misterpaladin/mconsole/blob/master/CHANGELOG.md)
+- [Creating modules](Creating-modules)
 
 #### Manual
 - [Constants](Constants)
