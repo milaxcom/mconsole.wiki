@@ -18,6 +18,7 @@
   - [Quotes](API#quotes)
   - [Search](API#search)
   - [Translations](API#translations)
+- [Structs](Structs)
 
 #### Content
 - [Blade directives](Blade-directives)
