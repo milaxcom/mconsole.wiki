@@ -3,6 +3,7 @@
 #### Getting started
 - [Installation guide](Installation-guide)
 - [Creating modules](Creating-modules)
+- [Breaking changes](Breaking-changes)
 
 #### Manual
 - [Constants](Constants)
