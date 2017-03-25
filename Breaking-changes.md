@@ -5,8 +5,5 @@
 - Controllers have to call `$this->redirect()` manually in `store`, `update` and `destroy` methods
 
 ### Other
-- Upload types constants now have struct `MconsoleUploadType`
-  - `MconsoleUploadType::Image`
-  - `MconsoleUploadType::Document`
-  - `MconsoleUploadType::Audio`
-  - `MconsoleUploadType::Video`
+- Upload types constants replaced by struct `MconsoleUploadType` (see [Structs](Structs))
+- Forms select values constants replaced by struct `MconsoleFormSelectType` (see [Structs](Structs))
