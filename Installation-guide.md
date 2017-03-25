@@ -61,15 +61,21 @@ Delete all default migrations from `/database/migrations` directory.
 Update your project `.gitignore` file:
 
 ```
+Homestead.yaml
+Homestead.json
 /vendor
 /node_modules
+/public/storage
+/storage/tmp
+/public/coverage
 /public/massets
 /public/mconsole-modules
 /public/storage
 /database/migrations/*
 !/database/migrations/.gitkeep
-/storage/tmp
 .env
+.DS_Store
+.npm_debug.log
 ```
 
 ## Installation
