@@ -65,7 +65,6 @@ Homestead.yaml
 Homestead.json
 /vendor
 /node_modules
-/public/storage
 /storage/tmp
 /public/coverage
 /public/massets
@@ -91,7 +90,7 @@ $ php artisan mconsole:install
 To update package run `composer update` and then `php artisan mconsole:install --update` option:
 
 ```sh
-$ composer update --no-scripts
+$ composer update
 $ php artisan mconsole:install --update
 ```
 
