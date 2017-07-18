@@ -6,7 +6,6 @@ Navigate to application directory and download [milax/mconsole](https://packagis
 
 ```sh
 $ composer require milax/mconsole
-$ composer require doctrine/dbal
 ```
 
 ## Prepare for installation
